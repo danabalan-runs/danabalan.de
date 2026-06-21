@@ -1,0 +1,2 @@
+<?= \Roots\view('partials.comments', $data ?? get_defined_vars())->render(); ?>
+<?php /**PATH C:\Users\drdig\Local Sites\painting-final\app\public\app\themes\sage-main\resources\views/partials/comments.blade.php ENDPATH**/ ?>

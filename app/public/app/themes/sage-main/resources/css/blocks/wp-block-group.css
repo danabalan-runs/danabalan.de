@@ -1,0 +1,40 @@
+.wp-block-group {
+
+  &.has-border {
+    @apply border-b border-border; 
+  }
+
+  @supports (-webkit-touch-callout: none) {
+      &.db-outline {
+        background-attachment: scroll;
+      }
+  }
+
+  &.db-outline {
+    @apply !mt-0 relative z-[1] bg-center bg-fixed !bg-size-[90%] md:!bg-size-[50%] bg-no-repeat bg-[url('@images/db-outline.svg')];
+
+    &::before {
+      @apply content-[''] absolute inset-0 backdrop-blur-[2px] md:backdrop-blur-[3px] -z-1;
+    }
+
+    > .wp-block-group {
+      @apply relative z-10 max-w-[var(--wp--style--global--wide-size)] mx-auto;
+    }
+
+    &.first {
+      @apply md:pt-[8vh];
+
+      &::after {
+        @apply content-[''] absolute w-full h-[200px] bg-center xl:bg-fixed bg-size-[90%] md:!bg-size-[50%] bg-no-repeat xl:bg-[url('@images/db.svg')] top-[-100px]  [mask-image:linear-gradient(to_top,transparent_0%,black_50%,black_100%)];
+      }
+    }
+  }
+  
+  &.baseline {
+    @apply items-baseline;
+
+    p {
+      @apply leading-[1];
+    }
+  }
+}

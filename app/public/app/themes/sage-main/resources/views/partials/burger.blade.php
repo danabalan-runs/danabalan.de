@@ -1,0 +1,1 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="17" height="11" fill="currentColor" viewBox="0 0 17 11"><rect width="17" height="1.32" fill="currentColor" rx=".66"/><rect width="17" height="1.32" y="4.84" fill="currentColor" rx=".66"/><rect width="17" height="1.32" y="9.68" fill="currentColor" rx=".66"/></svg>

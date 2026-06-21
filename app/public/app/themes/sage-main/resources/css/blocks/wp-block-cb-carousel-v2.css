@@ -1,0 +1,19 @@
+.wp-block-cb-carousel-v2 {
+	@apply rounded-lg;
+
+	.swiper {
+		@apply items-center;
+	}
+
+	.cb-wrapper {
+		@apply items-center;
+	}
+
+	.cb-button-next {
+		@apply right-0;
+	}
+
+	.cb-button-prev {
+		@apply left-0;
+	}
+}

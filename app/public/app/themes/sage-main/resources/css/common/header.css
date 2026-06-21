@@ -1,0 +1,74 @@
+body {
+
+  #main {
+    @apply mx-auto bg-background px-[20px];
+  }
+}
+
+.banner {
+  @apply px-5 h-[50px] md:h-[70px] bg-background/60 backdrop-blur-lg fixed w-full  top-0 z-50;
+
+  .alignwide {
+    @apply flex items-center h-[50px] mx-auto md:h-[70px] mx-auto;
+
+    a,
+    .brand {
+      @apply no-underline hover:underline font-normal uppercase font-bold text-foreground text-accent md:tracking-[1.4px] hover:text-foreground;
+
+      font-family: var(--font-playfair-display), serif;
+    }
+
+    #banner-right {
+      @apply flex gap-9 flex-grow justify-end items-center md:w-1/4;
+
+      .nav {
+        @apply hidden md:flex gap-4 md:gap-9 items-center;
+
+        a {
+          @apply transition-colors duration-300 text-foreground no-underline hover:underline uppercase text-[14px];
+
+          font-family: var(--font-playfair-display), serif;
+
+          &.current_page_item a {
+            @apply text-accent;
+          }
+        }
+      }
+
+      #burger-menu {
+        @apply w-[20px] h-[20px] hover:cursor-pointer flex items-center md:hidden;
+      }
+    }
+  }
+
+
+
+}
+
+  #mobile-menu {
+      @apply fixed visible top-[50px] inset-0 m-0 w-screen h-[calc(100dvh-50px)]  bg-background/80 backdrop-blur-lg z-40 flex flex-col justify-center translate-y-0 opacity-100 transition-all duration-500;
+
+      li {
+        @apply text-center py-4 relative border-0;
+
+        &::after {
+          @apply block content-['∿'] w-full absolute -bottom-3 left-1/2 translate-x-[-50%];
+        }
+
+        &:last-child::after {
+          @apply hidden;
+        }
+        
+        a {
+          @apply uppercase text-[16px] no-underline;
+
+          font-family: var(--font-playfair-display);
+          font-size: var(--wp--preset--font-size--h-1);
+        }
+      }
+   
+
+    &.closed {
+      @apply invisible opacity-0 pointer-events-none -translate-y-10;
+    }
+  }

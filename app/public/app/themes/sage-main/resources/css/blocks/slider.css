@@ -1,0 +1,31 @@
+.wp-block-group:has(.slider) {
+	&::before {
+		@apply pointer-events-none content-[''] z-20 block absolute w-full h-full bg-center bg-fixed bg-no-repeat inset-0 bg-[url('@images/brace-colored.svg')];
+	}
+}
+
+.wp-block-group.slider {
+	@apply bg-dark-blue-brace-colored relative gap-5 flex flex-col mb-40;
+
+	&::after {
+		@apply content-[''] block absolute w-full inset-0 bg-fixed bg-no-repeat bg-center bg-size-[30%] bg-[url('@images/blured_dot.svg')];
+	}
+
+	.wp-block-group {
+		@apply relative z-10 w-full;
+
+		.wp-block-columns {
+			@apply bg-dark-blue p-14 border border-hell-blue/20 rounded-[10px];
+
+			.wp-block-column {
+				/* @apply first:bg-dark-blue last:bg-dark-blue; */
+			}
+		}
+
+		li {
+			@apply lg:text-right;
+		}
+	}
+}
+
+

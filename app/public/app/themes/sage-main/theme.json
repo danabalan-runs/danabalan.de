@@ -1,0 +1,145 @@
+{
+  "__preprocessed__": "This file is used to build the theme.json file in the `public/build/assets` directory. The built artifact includes Tailwind's colors, fonts, and font sizes.",
+  "$schema": "https://schemas.wp.org/trunk/theme.json",
+  "version": 3,
+  "settings": {
+    "layout": {
+      "contentSize": "78rem",
+      "wideSize": "1200px"
+    },
+    "background": {
+      "backgroundImage": true
+    },
+    "color": {
+      "custom": false,
+      "customDuotone": false,
+      "customGradient": false,
+      "defaultDuotone": false,
+      "defaultGradients": false,
+      "defaultPalette": false,
+      "palette": [
+        { "slug": "background", "color": "#f5f2ed", "name": "Background" },
+        { "slug": "foreground", "color": "#2D3047", "name": "Foreground" },
+        { "slug": "dark-blue", "color": "#272838", "name": "Dark Blue" },
+        { "slug": "hell-blue", "color": "#5D536B", "name": "Hell Blue" },
+        { "slug": "accent", "color": "#3F292B", "name": "Accent" },
+        { "slug": "border", "color": "rgba(201,170,113,0.15)", "name": "Border" },
+        { "slug": "redish", "color": "rgba(201,170,113,0.15)", "name": "Redish" }
+      ],
+      "duotone": []
+    },
+    "spacing": {
+      "units": ["px", "%", "em", "rem", "vw", "vh"],
+      "customPadding": true,
+      "customMargin": true,
+      "blockGap": true,
+      "margin": true,
+      "padding": true,
+      "defaultSpacingSizes": false,
+      "fluid": {
+        "minWidth": "560px", 
+        "maxWidth": "1200px"
+      },
+"spacingSizes": [
+  {
+    "name": "Small (SM)",
+    "slug": "sm",
+    "size": "8px"
+  },
+  {
+    "name": "Medium (MD)",
+    "slug": "md",
+    "size": "16px"
+  },
+  {
+    "name": "Large (LG)",
+    "slug": "lg",
+    "size": "CLAMP(16px, 2.5vw, 32px)",
+    "fluid": false
+  },
+  {
+    "name": "X-Large (XL)",
+    "slug": "xl",
+    "size": "CLAMP(32px, 5vw, 64px)",
+    "fluid": false
+  },
+  {
+    "name": "XX-Large (XXL)",
+    "slug": "xxl",
+    "size": "CLAMP(64px, 9vw, 130px)",
+    "fluid": false
+  },
+  {
+    "name": "XXX-Large (XXXL)",
+    "slug": "xxxl",
+    "size": "CLAMP(50px, 12vw, 200px)",
+    "fluid": false
+  }
+]
+    },
+    "typography": {
+      "fluid": false,
+      "defaultFontFamilies": false,
+      "fontFamilies": [
+        {
+          "slug": "cormorant-garamond",
+          "fontFamily": "Cormorant Garamond, serif",
+          "name": "Cormorant Garamond"
+        },
+        {
+          "slug": "inter",
+          "fontFamily": "Inter, sans-serif",
+          "name": "Inter"
+        }
+      ],
+      "fontSizes": [
+        {
+          "name": "Heading 1 (H1)",
+          "slug": "h1",
+          "size": "CLAMP(48px, 6vw, 96px)",
+          "fluid": false
+        },
+        {
+          "name": "Heading 2 (H2)",
+          "slug": "h2",
+          "size": "CLAMP(32px, 4.5vw, 60px)",
+          "fluid": false
+        },
+        {
+          "name": "Heading 3 (H3)",
+          "slug": "h3",
+          "size": "CLAMP(28px, 3.5vw, 48px)",
+          "fluid": false
+        },
+        {
+          "name": "Heading 4 (H4)",
+          "slug": "h4",
+          "size": "CLAMP(24px, 3vw, 34px)",
+          "fluid": false
+        },
+        {
+          "name": "Heading 5 (H5)",
+          "slug": "h5",
+          "size": "CLAMP(20px, 2.2vw, 24px)",
+          "fluid": false
+        },
+        {
+          "name": "Heading 6 (H6)",
+          "slug": "h6",
+          "size": "20px"
+        },
+        {
+          "name": "Paragraph (P)",
+          "slug": "p",
+          "size": "18px"
+        },
+        {
+          "name": "Extra Small (XS)",
+          "slug": "xs",
+          "size": "16px"
+        }
+      ],
+      "lineHeight": {}
+    }
+  }
+}

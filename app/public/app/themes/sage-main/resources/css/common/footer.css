@@ -1,0 +1,26 @@
+footer{
+  @apply border-t border-border;
+
+  .widget > .wp-block-group {
+    @apply px-5;
+
+    .wp-block-columns {
+      @apply max-md:flex-col-reverse max-md:gap-2;
+
+      .wp-block-column {
+        &:last-child {
+          @apply md:text-right;
+
+          p {
+            @apply flex gap-8 md:justify-end-safe;
+          }
+        }
+        
+
+        a {
+          @apply no-underline hover:underline;
+        }
+      }
+    }
+  }
+}

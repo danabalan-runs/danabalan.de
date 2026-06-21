@@ -1,0 +1,92 @@
+.editor-styles-wrapper
+  .is-root-container.is-layout-flow
+  > .block-editor-block-list__block {
+  * {
+    text-rendering: geometricprecision;
+    box-sizing: border-box;
+
+    @apply font-OpenSans;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    @apply m-0 mb-5 font-bold text-[#009BB4];
+  }
+
+  h1 {
+    @apply text-h1;
+  }
+
+  h2 {
+    @apply text-h2;
+  }
+
+  p {
+    @apply mt-0 mb-5 text-[18px] font-medium;
+  }
+
+  strong {
+    @apply font-bold;
+  }
+
+  a {
+    @apply font-bold cursor-pointer;
+
+    &:not(header a) {
+      @apply underline underline-offset-2 decoration-[#009BB4];
+
+      &:hover {
+        @apply text-text/50 transition-colors;
+      }
+    }
+  }
+
+  ul,
+  ol {
+    > li {
+      @apply pl-0 mb-2;
+    }
+  }
+}
+
+/* Reset page/post title color */
+
+#editor
+.edit-post-visual-editor__post-title-wrapper .editor-post-title  {
+  color: revert;
+  font-size: revert;
+  font-weight: revert;
+  line-height: revert;
+  margin: revert;
+}
+
+[data-type*='acf/'] {
+  padding: 0 !important;
+  margin: 0 !important;
+  background-color: transparent !important;
+}
+
+/* Reset page/post title color */
+
+#editor
+  > div
+  > div.edit-post-layout.is-mode-visual.is-sidebar-opened.interface-interface-skeleton.has-footer
+  > div.interface-interface-skeleton__editor
+  > div.interface-interface-skeleton__body
+  > div.interface-navigable-region.interface-interface-skeleton__content
+  > div.edit-post-visual-editor
+  > div.edit-post-visual-editor__content-area
+  > div
+  > div.editor-styles-wrapper.block-editor-writing-flow
+  > div.edit-post-visual-editor__post-title-wrapper.is-layout-flow
+  > h1 {
+  color: revert;
+  font-size: revert;
+  font-weight: revert;
+  line-height: revert;
+  margin: revert;
+}

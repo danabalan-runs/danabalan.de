@@ -1,0 +1,22 @@
+@import "tailwindcss";
+@import "./blocks/wp-block-query.css";
+@import "./common/typography.css";
+@import "./common/theme.css";
+@source "../../app/**/*.php";
+@source "../**/*.blade.php";
+@source "../**/*.js";
+
+@import "./blocks/wp-block-button.css";
+@import "./blocks/wp-block-cb-carousel-v2.css";
+@import "./blocks/wp-block-cover.css";
+@import "./blocks/wp-block-group.css";
+@import "./blocks/wp-block-list.css";
+@import "./blocks/wp-block-spacer.css";
+@import "./blocks/wpcf7-form.css";
+
+@import "./common/footer.css";
+@import "./common/header.css";
+/* @import "./common/fonts.css";
+
+
+@import "./common/theme.css"; */

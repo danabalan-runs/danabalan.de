@@ -1,0 +1,81 @@
+*::selection,
+::-moz-selection {
+  @apply bg-accent text-background;
+}
+
+html {
+  @apply scroll-smooth;
+}
+
+.is-desktop-preview .is-root-container,
+#app > .main,
+#app > footer {
+  text-rendering: geometricprecision;
+  box-sizing: border-box;
+
+  @apply antialiased;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  @apply text-foreground leading-[1.2] !mt-0;
+  font-family: var(--font-playfair-display), serif;
+}
+
+h1 {
+  font-size: clamp(48px, calc(48px + (96px - 48px) * (100vw - 320px) / 1280px), 96px);
+}
+
+h2 {
+  font-size: clamp(32px, calc(32px + (60px - 32px) * (100vw - 320px) / 1280px), 60px);
+}
+
+h3 {
+  font-size: clamp(28px, calc(28px + (48px - 28px) * (100vw - 320px) / 1280px), 48px);
+}
+
+h4 {
+  font-size: clamp(24px, calc(24px + (34px - 24px) * (100vw - 320px) / 1280px), 34px);
+}
+
+h5 {
+  font-size: clamp(20px, calc(20px + (24px - 20px) * (100vw - 320px) / 1280px), 24px);
+}
+
+h6 {
+  font-size: clamp(16px, calc(16px + (20px - 16px) * (100vw - 320px) / 1280px), 20px);
+}
+
+p {
+  @apply mb-4 last:mb-0 leading-[140%];
+
+  mark {
+    @apply bg-accent text-background;
+  }
+}
+
+a {
+  @apply focus:outline-none;
+
+  &:focus {
+    @apply underline;
+  }
+}
+
+.has-dm-mono-font-family {
+  @apply tracking-wider;
+}
+
+.has-h-0-font-size {
+  @apply lg:leading-[100%];
+}
+
+mark {
+  font-family: var(--wp--preset--font-family--ballet);
+
+  @apply text-[170%] md:mix-blend-multiply pl-2;
+}

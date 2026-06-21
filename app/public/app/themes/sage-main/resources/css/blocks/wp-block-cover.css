@@ -1,0 +1,19 @@
+.wp-block-cover {
+  @apply p-0;
+  
+  .wp-block-cover__image-background {
+    @apply bg-size-[90%] md:bg-size-[50%];
+  }
+
+  &.empty {
+    @apply min-h-[100px] md:min-h-[40vh];
+  }
+
+  &.hide {
+    @apply hidden;
+  }
+
+  .has-parallax {
+    @apply !bg-scroll xl:!bg-fixed;
+  }
+}

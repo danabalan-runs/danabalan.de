@@ -1,0 +1,23 @@
+/* @font-face {
+  font-family: 'SmoochSans';
+  src: url('/app/themes/db/resources/fonts/SmoochSans-SemiBold.woff2') format('woff2');
+  font-weight: 600;
+  font-display: swap;
+}
+ */
+
+@font-face {
+  font-family: SmoochSans;
+  src: url('/app/themes/db/resources/fonts/SmoochSans-SemiBold.ttf') format('truetype');
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap; 
+}
+
+@font-face {
+  font-family: Comfortaa;
+  src: url('/app/themes/db/resources/fonts/Comfortaa-Regular.ttf') format('truetype');
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap; 
+}

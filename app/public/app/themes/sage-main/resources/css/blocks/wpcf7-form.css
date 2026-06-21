@@ -1,0 +1,30 @@
+.wpcf7-form {
+	label,
+	.wpcf7-form-control-wrap {
+		@apply block;
+	}
+
+	input:not([type='checkbox'], [type='submit']),
+	textarea {
+		@apply min-h-8 max-h-20 mt-2 border-b border-accent w-full;
+
+		&:focus {
+			@apply outline-none ring-2 ring-accent ring-offset-2;
+		}
+	}
+
+	input[type='submit']{
+		@apply bg-accent hover:cursor-pointer hover:bg-[#A63D40] mt-4 text-white font-[var(--wp--preset--font-family--dm-mono)] leading-[10px] text-[12px] px-[18px] py-[10px] rounded-sm transition-all duration-300;
+	}
+
+	.wpcf7-acceptance {
+		.wpcf7-list-item {
+			@apply m-0;
+
+			.wpcf7-list-item-label::before {
+				@apply inline-block w-4;
+			}
+		}
+	}
+}
+

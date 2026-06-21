@@ -1,0 +1,51 @@
+# Application
+app/plugins/*
+!app/plugins/.gitkeep
+app/public/app/mu-plugins/*
+!app/public/app/mu-plugins/.gitkeep
+app/public/app/themes/twentytwenty*/
+app/public/app/upgrade
+app/public/app/uploads/*
+!app/public/app/uploads/.gitkeep
+app/public/app/cache/*
+app/public/app/webp-express/*
+!app/public/app/webp-express/.gitkeep
+
+# WordPress
+htdocs/wp
+!htdocs/.htaccess
+
+# Logs
+*.log
+
+# Dotenv
+app/public/.env
+.env.*
+!.env.example
+!.env.local
+
+# ddev
+.ddev
+!.ddev/config.yaml
+!.ddev/db_snapshots/template-db*
+!.ddev/addon-metadata
+!.ddev/commands/host
+!.ddev/docker-compose.phpmyadmin-norouter.yaml
+!.ddev/docker-compose.phpmyadmin.yaml
+!.ddev/db_snapshots/starter*
+!.ddev/db_snapshots/*
+
+# Composer
+/vendor
+composer.lock
+
+# WP-CLI
+wp-cli.local.yml
+node_modules
+
+#Jetbrains Products
+.idea
+prod
+composer.back.json
+
+.ddev/db_snapshots

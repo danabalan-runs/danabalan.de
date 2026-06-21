@@ -1,0 +1,7 @@
+.wp-block-list {
+  @apply opacity-100;
+
+	li {
+		@apply border-t border-border py-2 first:mt-0 first:border-t-0;
+	}
+}
